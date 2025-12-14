@@ -6,6 +6,8 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  // Uncomment the line below for static export (for shared hosting)
+  // output: 'export',
 }
 
 export default nextConfig
